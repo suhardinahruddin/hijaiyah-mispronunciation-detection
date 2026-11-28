@@ -52,13 +52,36 @@ Notebook outputs have been cleared.
 
 ## Data Split
 
-`splits.csv` assigns each recording to a data split.
+`splits.csv` lists all 14,000 recordings from 100 speakers and assigns each one to a split. The split is speaker-independent: no speaker appears in more than one of the training, validation, and test sets.
+
+| Split | Recordings | Speakers |
+|---|---:|---:|
+| `train` | 8,849 | 70 |
+| `val` | 1,923 | 15 |
+| `test` | 1,910 | 15 |
+| **Used in experiments** | **12,682** | **100** |
+| `excluded` | 1,318 | |
+| **Total** | **14,000** | |
 
 | Column | Description |
 |---|---|
 | `audio_id` | Recording identifier |
 | `speaker_id` | Anonymized speaker code (e.g., `SPK001`) |
-| `split` | Split assignment (e.g., `train`) |
+| `split` | `train`, `val`, `test`, or `excluded` |
+
+### Excluded Recordings
+
+The 1,318 recordings marked `excluded` (about 9.4% of the total) are not used for training, validation, or testing. The preprocessing and audit notebooks (`01_preprocessing`, `02_audit_dedup`) define the following exclusion criteria under their default configuration:
+
+| Reason code | Criterion |
+|---|---|
+| `annotator_tidak_sepakat` | Annotators disagreed on the labels |
+| `label_tidak_lengkap` | Labels from one or more annotators were missing |
+| `tanpa_label` | No label was available |
+| `noise_tidak_layak` | Unusable or unrecognizable audio, or invalid label values |
+| `label_inkonsisten` | The correctness label contradicted the annotated letter and characteristics |
+| `audio_bermasalah` | The audio file failed the processing checks |
+| `near_duplikat` | Near-duplicate of a recording from another speaker (one copy is kept) |
 
 ## Requirements
 
