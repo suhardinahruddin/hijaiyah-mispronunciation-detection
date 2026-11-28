@@ -1,0 +1,15 @@
+# Abaikan semua berkas, tetapi tetap telusuri folder
+*
+!*/
+
+# Hanya ini yang boleh masuk
+!.gitignore
+!README.md
+!*.ipynb
+!src/**/*.py
+!/splits.csv
+
+# Larangan (harus tetap di bagian bawah)
+[Rr][Aa][Hh][Aa][Ss][Ii][Aa]_*
+.ipynb_checkpoints/
+__pycache__/
