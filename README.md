@@ -19,8 +19,8 @@ Research code for detecting pronunciation errors in isolated Hijaiyah letter rec
 ├── 08_verifikasi_training.ipynb
 ├── 09_verifikasi_evaluasi.ipynb
 ├── 10_laporan_akhir.ipynb
-├── R1_revisi_reviewer.ipynb
-├── R2_revisi_reviewer.ipynb
+├── R1_revisi.ipynb
+├── R2_revisi.ipynb
 ├── T1_demo_inference.ipynb
 ├── T2_baseline_ssl.ipynb
 ├── T3_audit_buta.ipynb
@@ -43,7 +43,7 @@ Run the main notebooks in numerical order.
 | `08_verifikasi_training` | Training verification |
 | `09_verifikasi_evaluasi` | Evaluation verification |
 | `10_laporan_akhir` | Final report |
-| `R1_revisi_reviewer`, `R2_revisi_reviewer` | Additional analyses for reviewer revisions |
+| `R1_revisi`, `R2_revisi` | Additional revisions |
 | `T1_demo_inference` | Inference demo |
 | `T2_baseline_ssl` | Self-supervised learning (SSL) baseline |
 | `T3_audit_buta` | Blind audit |
